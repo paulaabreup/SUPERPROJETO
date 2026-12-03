@@ -4,14 +4,14 @@ Projeto desenvolvido para a disciplina de probabilidade e estatística experimen
 
 ---
 
-## 👥 Integrantes da Equipe
+## Integrantes da Equipe
 * **Francinetti Pessoa** 
 * **Alycia Brasil** 
 * **Paulo Amaral** 
 
 ---
 
-## 📊 Fonte e Descrição do Dataset
+## Fonte e Descrição do Dataset
 * **Nome:** Titanic - Machine Learning from Disaster (`Titanic-Dataset.csv`)
 * **Fonte Oficial:** [Kaggle — Titanic Dataset](https://www.kaggle.com/c/titanic/data)
 * **Dimensão:** 891 registros (passageiros) e 12 variáveis originais.
@@ -19,7 +19,7 @@ Projeto desenvolvido para a disciplina de probabilidade e estatística experimen
 
 ---
 
-## 🧹 Tratamento, Limpeza e Engenharia de Atributos
+## Tratamento, Limpeza e Engenharia de Atributos
 Para garantir a integridade estatística e evitar vazamento de dados (*data leakage*), o conjunto foi dividido em **80% treino** e **20% teste** (estratificado pela variável alvo) antes da imputação de valores ausentes:
 
 | Etapa / Variável | Problema Identificado | Tratamento Aplicado | Justificativa Técnica |
@@ -33,7 +33,7 @@ Para garantir a integridade estatística e evitar vazamento de dados (*data leak
 
 ---
 
-## 📐 Modelagem Probabilística e Classificação
+## Modelagem Probabilística e Classificação
 
 ### 1. Teorema de Bayes (Classificador Naive Bayes Categórico)
 Implementado de forma explícita (sem caixa-preta) para calcular a probabilidade *a posteriori* de sobrevivência dado o perfil $X = (\text{Sexo}, \text{Classe}, \text{Faixa etária}, \text{Família}, \text{Embarque})$:
@@ -51,7 +51,7 @@ Os atributos categóricos foram transformados via `OneHotEncoder(handle_unknown=
 
 ---
 
-## 🖥️ Funcionalidades do Dashboard Interativo
+## Funcionalidades do Dashboard Interativo
 1. **Aba 1 — Análise dos Dados (EDA):**
    * Filtros dinâmicos na barra lateral por **Sexo** e **Classe Socioeconômica**.
    * Painel expansível com diagnóstico de qualidade, valores ausentes, *outliers* (IQR) e justificativas técnicas.
@@ -67,7 +67,7 @@ Os atributos categóricos foram transformados via `OneHotEncoder(handle_unknown=
 
 ---
 
-## 📂 Estrutura do Repositório
+## Estrutura do Repositório
 ```text
 projeto-titanic-estatistica/
 ├── titanic.py              # Código principal do pipeline de dados, modelos e dashboard Streamlit
