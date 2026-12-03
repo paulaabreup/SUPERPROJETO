@@ -6,8 +6,8 @@ Projeto desenvolvido para a disciplina de probabilidade e estatística experimen
 
 ## 👥 Integrantes da Equipe
 * **Francinetti Pessoa** 
-* **Alycia Brasil ** 
-* **Paulo Amaral ** 
+* **Alycia Brasil** 
+* **Paulo Amaral** 
 
 ---
 
